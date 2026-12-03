@@ -1,71 +1,53 @@
-# Persian & International Events | مناسبت‌های ایران، آمریکا و جهان
+# Persian & International Calendar | تقویم مناسبت‌های ایران و جهان
 
-تقویمی دوزبانه برای مناسبت‌های فرهنگی ایران، تعطیلات آمریکا و روزهای جهانی. فایل `persian-international-events.ics` شامل توضیح کوتاه فارسی و انگلیسی برای هر مناسبت است.
+A bilingual calendar for keeping track of Persian celebrations, US holidays, and a selection of international observances—all in one place.
 
-## ویژگی‌ها و محدوده
+تقویمی دوزبانه برای اینکه جشن‌های ایرانی، تعطیلات آمریکا و چند مناسبت جهانی را یک‌جا داشته باشیم.
 
-- رویدادها تمام‌روز و آزاد (Free) هستند و یادآور یک روز پیش دارند. پشتیبانی از یادآور به نرم‌افزار تقویم بستگی دارد.
-- مناسبت‌های خورشیدی از دسامبر ۲۰۲۶ تا پایان ۲۱۰۰ جداگانه محاسبه شده‌اند. تاریخ‌های ثابت و مناسبت‌های مبتنی بر روز هفته در تقویم میلادی با قانون سالانه، بدون تاریخ پایان، تکرار می‌شوند.
-- چند تاریخ قمری نزدیک برای ایران اضافه شده‌اند، ولی فایل، تقویم کامل قمری و همه تعطیلات رسمی ایران نیست. تاریخ‌های آینده قمری با برچسب تقریبی مشخص شده‌اند و ممکن است پس از اعلام رسمی تغییر کنند.
-- این فایل مستقل است؛ ورود آن به Google Calendar اشتراک ایجاد نمی‌کند و با تغییر فایل در GitHub خودکار به‌روز نمی‌شود.
+[Download the calendar / دانلود تقویم](persian-international-events.ics)
 
-## مناسبت‌های این مجموعه
+## What's inside?
 
-### ایران
+You'll find Nowruz, Yalda, Chaharshanbe Suri and other Persian celebrations alongside US holidays like Thanksgiving, Memorial Day and Independence Day. There are also occasions such as Valentine's Day, Mother's Day, Father's Day and International Women's Day. Each event has a short description in Persian and English.
 
-- **نوروز:** آغاز سال خورشیدی و جشن بهار؛ ۱ فروردین.
-- **سیزده‌به‌در:** روز طبیعت؛ ۱۳ فروردین.
-- **چهارشنبه‌سوری:** جشن آتش، غروب سه‌شنبه پیش از آخرین چهارشنبه سال خورشیدی.
-- **یلدا:** جشن خانوادگی شب چله، از غروب ۳۰ آذر.
-- **مهرگان:** جشن مهر و برداشت محصول؛ در این فایل ۱۶ مهر انتخاب شده و ۱۰ مهر رسم دیگری است.
-- **سده:** جشن آتش در میانه زمستان؛ ۱۰ بهمن.
-- **سپندارمذگان:** جشن زمین و مهر؛ در این فایل ۵ اسفند انتخاب شده و ۲۹ بهمن تاریخ رایج دیگری است.
-- **روز پدر ایران:** ۱۳ رجب، هم‌زمان با ولادت امام علی؛ در فایل فقط تاریخ‌های نزدیک و مشخص درج شده‌اند.
-- **روز مادر ایران:** ۲۰ جمادی‌الثانی، هم‌زمان با ولادت حضرت فاطمه؛ تاریخ ۲۰۲۷ تخمینی است و منابع بر سر آن اختلاف دارند.
-- **روزهای معلم، پزشک، دانشجو و مهندس ایران:** به‌ترتیب ۱۲ اردیبهشت، ۱ شهریور، ۱۶ آذر و ۵ اسفند.
-- **ملی شدن صنعت نفت:** ۲۹ اسفند.
-- **رویدادهای قمری منتخب ۲۰۲۷:** آغاز رمضان، عید فطر و روز دوم آن، عید قربان، عید غدیر، تاسوعا و عاشورا؛ همه تقریبی و نیازمند بررسی با تقویم رسمی ایران هستند.
+Iranian solar dates are included from December 2026 through 2100. Gregorian dates and weekday-based observances repeat annually without an end date. Events are all-day, marked as free, and include a reminder one day beforehand; your calendar app may handle reminders differently.
 
-### آمریکا و مناسبت‌های بین‌المللی
+The calendar also includes a small selection of Iranian lunar observances for nearby years. **These dates are tentative**: moon sightings and official announcements can change them. This is not a complete list of Iranian religious or public holidays. Dates far into the future, especially around 2090 and later, should also be checked against the official Iranian calendar when available.
 
-- **سال نو و شب سال نو میلادی:** آغاز سال و شب پایانی سال میلادی.
-- **ولنتاین:** روز ابراز عشق و محبت؛ ۱۴ فوریه.
-- **هالووین:** جشن لباس‌های مبدل و قاشق‌زنی؛ ۳۱ اکتبر.
-- **کریسمس:** جشن مسیحی میلاد عیسی و تعطیلی فرهنگی؛ ۲۵ دسامبر.
-- **روز مادر و روز پدر آمریکا:** به‌ترتیب دومین یکشنبه مه و سومین یکشنبه ژوئن؛ متفاوت با روزهای ایران.
-- **روز مارتین لوتر کینگ:** بزرگداشت رهبر حقوق مدنی؛ سومین دوشنبه ژانویه.
-- **زادروز واشینگتن / روز رؤسای جمهور:** تعطیلی فدرال سومین دوشنبه فوریه.
-- **Memorial Day:** یادبود نظامیان آمریکایی جان‌باخته در خدمت؛ آخرین دوشنبه مه.
-- **Juneteenth:** بزرگداشت رهایی بردگان و اعلام آزادی در تگزاس در سال ۱۸۶۵؛ ۱۹ ژوئن.
-- **روز استقلال آمریکا:** سالگرد اعلامیه استقلال؛ ۴ ژوئیه.
-- **Labor Day آمریکا:** بزرگداشت کارگران؛ نخستین دوشنبه سپتامبر، متفاوت با روز جهانی کارگر.
-- **Columbus Day / Indigenous Peoples’ Day:** تعطیلی فدرال روز کلمب و در بعضی مناطق بزرگداشت بومیان؛ دومین دوشنبه اکتبر.
-- **Veterans Day:** قدردانی از کهنه‌سربازان؛ ۱۱ نوامبر.
-- **Thanksgiving آمریکا:** جشن شکرگزاری؛ چهارمین پنجشنبه نوامبر.
-- **روزهای جهانی زن، شادی، زمین، کارگر، محیط زیست، صلح، معلم، سلامت روان و حقوق بشر:** روزهای آگاهی و قدردانی مرتبط با هر موضوع.
+For Persian festivals with more than one customary date, this calendar uses **16 Mehr for Mehregan** and **5 Esfand for Sepandarmazgan**; the event descriptions mention the alternatives. US observed holidays follow the usual federal rules for a Monday–Friday schedule. Individual employers may observe different days.
 
-روز جایگزین تعطیلات ثابت آمریکا در آخر هفته نیز جداگانه برای سال‌های تا ۲۱۰۰ درج شده است. این روزها بر مبنای قاعده عمومی کارکنان فدرال با برنامه دوشنبه تا جمعه هستند؛ تعطیلی شرکت‌ها و برنامه‌های کاری متفاوت است و تغییر قانون یا تعطیلی‌های موردی را پوشش نمی‌دهد.
+## Import into Google Calendar
+
+1. Download the [ICS file](persian-international-events.ics).
+2. On a computer, open Google Calendar. Next to **Other calendars**, select **+ → Create new calendar**.
+3. Go to **Settings → Import & export**, choose the file and select the new calendar as the destination.
+4. Check an event's availability and reminder after importing. To avoid duplicates, hide any overlapping calendar. For an updated version, import into a new calendar and hide the previous one.
+
+Importing creates a copy; it does not subscribe to this repository or receive updates automatically.
+
+## این تقویم چه دارد؟
+
+از نوروز و یلدا و چهارشنبه‌سوری تا شکرگزاری، روز استقلال و تعطیلات مهم آمریکا، در کنار مناسبت‌هایی مثل ولنتاین، روز مادر، روز پدر و روز جهانی زن. برای هر مناسبت هم توضیح کوتاهی به فارسی و انگلیسی نوشته شده است.
+
+تاریخ‌های خورشیدی از **دسامبر ۲۰۲۶ تا پایان ۲۱۰۰** در فایل آمده‌اند. مناسبت‌های میلادی ثابت و مناسبت‌هایی که بر اساس روز هفته تعیین می‌شوند، هر سال بدون تاریخ پایان تکرار می‌شوند. رویدادها تمام‌روز و آزاد (**Free**) هستند و یادآور یک روز قبل دارند؛ البته عملکرد یادآور به برنامه تقویم بستگی دارد.
+
+چند مناسبت قمری ایران برای سال‌های نزدیک هم در فایل هست، اما **تاریخ‌های آینده تقریبی‌اند** و ممکن است با رؤیت هلال یا اعلام رسمی تغییر کنند. این مجموعه فهرست کامل تعطیلات مذهبی یا رسمی ایران نیست. بهتر است تاریخ‌های دور، به‌خصوص حوالی ۲۰۹۰ به بعد، با تقویم رسمی همان زمان بررسی شوند.
+
+برای مناسبت‌هایی که بیش از یک تاریخ رایج دارند، این فایل **۱۶ مهر برای مهرگان** و **۵ اسفند برای سپندارمذگان** را انتخاب کرده و به تاریخ دیگر در توضیح رویداد اشاره می‌کند. روزهای جایگزین تعطیلات آمریکا طبق قاعده معمول کارکنان فدرال با هفته کاری دوشنبه تا جمعه ثبت شده‌اند؛ برنامه شرکت‌ها ممکن است متفاوت باشد.
 
 ## ورود به Google Calendar
 
-۱. فایل `.ics` را دانلود کن. در نسخه رایانه‌ای Google Calendar کنار **Other calendars** روی **+** و سپس **Create new calendar** بزن و یک تقویم جدید بساز.
-۲. به **Settings → Import & export → Import** برو؛ فایل را انتخاب کن و همان تقویم جدید را به عنوان مقصد انتخاب کن.
-۳. یک یا دو رویداد را باز کن و وضعیت Free و یادآور را بررسی کن. اگر لازم بود از تنظیمات همان تقویم، **All-day event notifications** را تنظیم کن.
-۴. برای جلوگیری از نمایش تکراری، تقویم‌های مشابه را پنهان کنید. واردکردن دوباره فایل لزوماً رویدادهای قبلی را به‌روزرسانی نمی‌کند؛ برای نسخه جدید می‌توان تقویم جداگانه ساخت.
+۱. [فایل تقویم](persian-international-events.ics) را دانلود کنید.
+۲. در نسخه رایانه‌ای Google Calendar، کنار **Other calendars** روی **+** و سپس **Create new calendar** بزنید و یک تقویم جدید بسازید.
+۳. به **Settings → Import & export** بروید، فایل را انتخاب کنید و تقویم جدید را به عنوان مقصد قرار دهید.
+۴. پس از ورود، وضعیت آزاد بودن و یادآور یکی از رویدادها را بررسی کنید. برای جلوگیری از نمایش تکراری، تقویم‌های مشابه را پنهان کنید. برای نسخه جدید نیز می‌توانید یک تقویم تازه بسازید و نسخه قبلی را پنهان کنید.
 
-## روش و محدودیت‌ها
+با ورود فایل، یک نسخه مستقل به تقویم اضافه می‌شود؛ تغییرات بعدی این مخزن به‌صورت خودکار در آن اعمال نمی‌شوند.
 
-تاریخ‌های خورشیدی با پیاده‌سازی تقویم فارسی ICU تبدیل شده‌اند. قاعده تقویم ایران نجومی است و برای سال‌های دور، به‌خصوص حوالی ۲۰۹۰ به بعد، مبنای مکانی محاسبه و تقویم‌های رسمی آینده می‌توانند نتیجه را تغییر دهند. این فایل یک نسخه ثابت است و به بازبینی و انتشار نسخه‌های اصلاحی نیاز دارد. به دلیل اختلاف در محاسبات و رؤیت هلال، تاریخ‌های قمری را از تقویم رسمی همان سال تأیید کنید.
+## Sources | منابع
 
-## منابع
-
-- [Unicode ICU — Persian calendar and limitations](https://unicode-org.github.io/icu-docs/apidoc/released/icu4j/com/ibm/icu/util/PersianCalendar.html)
-- [Unicode discussion — 2091 and Iranian calendar reference](https://github.com/unicode-org/icu4x/issues/4713)
-- [Encyclopaedia Iranica — Mehregan](https://www.iranicaonline.org/articles/mehragan/)
-- [Iranian Father’s Day](https://www.persian-calendar.com/events/birth-of-imam-ali-fathers-day)
-- [Iranian Mother’s Day 2027: one estimate](https://digipostal.ir/calendar/1406/mothers-day)
-- [Iranian Mother’s Day 2027: alternative estimate](https://keyeh.ir/events/01a1553a-8f53-703e-8c77-3e136ce83fcb/%D9%88%D9%84%D8%A7%D8%AF%D8%AA-%D8%AD%D8%B6%D8%B1%D8%AA-%D9%81%D8%A7%D8%B7%D9%85%D9%87-%D8%B2%D9%87%D8%B1%D8%A7-%D8%B3-%D9%88-%D8%B1%D9%88%D8%B2-%D9%85%D8%A7%D8%AF%D8%B1)
-- [Iran 2027 lunar observances — tentative](https://www.timeanddate.com/holidays/iran/2027)
-- [US Office of Personnel Management — federal holidays](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/)
-- [United Nations — international observances](https://www.un.org/en/observances/list-days-weeks)
-- [Google Calendar — create a calendar](https://support.google.com/calendar/answer/37095?hl=en) · [import events](https://support.google.com/calendar/answer/37118?hl=en)
+- [Unicode ICU: Persian calendar and its limits](https://unicode-org.github.io/icu-docs/apidoc/released/icu4j/com/ibm/icu/util/PersianCalendar.html) · [Discussion of Iranian dates around 2091](https://github.com/unicode-org/icu4x/issues/4713)
+- [Encyclopaedia Iranica: Mehregan](https://www.iranicaonline.org/articles/mehragan/) · [Iranian Father's Day](https://www.persian-calendar.com/events/birth-of-imam-ali-fathers-day)
+- [Iranian Mother's Day 2027: one estimate](https://digipostal.ir/calendar/1406/mothers-day) · [Alternative estimate](https://keyeh.ir/events/01a1553a-8f53-703e-8c77-3e136ce83fcb/)
+- [Iranian holidays in 2027](https://www.timeanddate.com/holidays/iran/2027) · [US federal holidays](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) · [UN observances](https://www.un.org/en/observances/list-days-weeks)
+- [Google Calendar: creating a calendar](https://support.google.com/calendar/answer/37095?hl=en) · [Importing events](https://support.google.com/calendar/answer/37118?hl=en)
